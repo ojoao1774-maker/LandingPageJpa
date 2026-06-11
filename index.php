@@ -15,6 +15,10 @@ require_once 'modulos/menu.php';
 <main class="container">
     <div class="row">
         <?php 
+
+        include_once 'modulos/topo.php';
+
+        include_once 'modulos/menu.php';
         // Inclui a seção de conteúdo principal
         require_once 'modulos/conteudo.php'; 
         
